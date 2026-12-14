@@ -10,6 +10,8 @@ With a strong foundation in clean architecture, debugging, database optimization
 
 ## 🚀 About Me
 
+## 🚀 About Me
+
 - 💻 **Full-Stack PHP & Laravel Developer** with **4+ years of production development experience**
 - 🏢 **Founder & CEO at [dewasharif.com](https://dewasharif.com/)** — Built and operating a multi-service portal featuring hotel bookings, cab rentals, e-commerce workflows, and local information services
 - 🤝 **Freelance Full-Stack Developer** collaborating with **UXD Media Pvt. Ltd.** on **[HostLok](https://hostlok.com/)**
@@ -20,6 +22,7 @@ With a strong foundation in clean architecture, debugging, database optimization
 - 🚀 Skilled in **live server deployments, SSL, DNS, and production maintenance** on **Hostinger & cPanel**
 - 📍 **Location:** Dewa Sharif, Barabanki, Uttar Pradesh, India
 - ⚡ **Availability:** Immediate Joiner
+- 📄 **Resume / CV:** [Download My CV (PDF)](https://github.com/shahzade-alam/shahzade-alam/blob/main/Shahzade_Alam_Full_Stack_Developer_Dec-2026.pdf)
 
 ---
 
