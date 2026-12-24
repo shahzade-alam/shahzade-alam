@@ -129,7 +129,7 @@ College management portal developed with **Laravel, PHP, MySQL, and Bootstrap**:
 
 ## 🎓 Education
 
-- **Bachelor of Computer Applications (BCA)** — Integral University, Lucknow *(2018 – 2021)* | **74%**
+- **Bachelor of Computer Applications (BCA)** — Integral University, Lucknow *(2018 – 2021)* | **75.8%**
 - **Intermediate (10+2)** — Pratibha Inter College *(2010 – 2012)* | **62.4%**
 - **High School (10th)** — Pratibha Inter College *(2008 – 2010)* | **64%**
 
