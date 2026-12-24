@@ -58,7 +58,12 @@ With a strong foundation in clean architecture, debugging, database optimization
 
 ## 💼 Professional Experience
 
-### 1. Freelance Full-Stack Developer (PHP / Laravel)
+### 1. Full-Stack Developer (PHP / Laravel)
+**Company:** Innovation Trove LLP ([innovationtrove.in](https://innovationtrove.in/)) | *Nov 2022 – Present*
+- Developed, customized, and maintained multiple full-stack web applications across ed-tech, healthcare, e-commerce, estimation tools, and AI domains.
+- Collaborated on database architecture, REST API development, admin dashboards, bug fixing, and live client deployments.
+
+### 2. Freelance Full-Stack Developer (PHP / Laravel)
 **Client:** UXD Media Pvt. Ltd. ([uxdmedia.com](https://uxdmedia.com/)) | *August 2026 – Present*
 - Architected, developed, and scaled **[HostLok](https://hostlok.com/)**, a production-grade domain registration and web hosting platform.
 - Integrated **OpenProvider API** for automated domain search, registration, WHOIS lookup, and domain lifecycle management.
@@ -66,18 +71,13 @@ With a strong foundation in clean architecture, debugging, database optimization
 - Engineered a **2-stage automated cart abandonment email reminder system** using Cron Jobs to boost checkout conversions.
 - Managed complete production migration, MySQL database setup, and live deployments on **Hostinger**.
 
-### 2. Founder & CEO
+### 3. Founder & CEO
 **Venture:** [dewasharif.com](https://dewasharif.com/) | *2021 – Present*
 - Founded, architected, and operate a comprehensive Laravel-based multi-service web portal.
 - Built end-to-end **Hotel Booking**, **Cab Rental**, and **Online E-Commerce** modules with dynamic pricing and order tracking.
 - Integrated **Razorpay** for seamless online payments and **Meta WhatsApp Cloud API** for instant booking and order notifications.
 - Managed SEO, Google Search Console, Google Analytics, content management, video sections, and ad placements.
-
-### 3. Full-Stack Developer (PHP / Laravel)
-**Company:** Innovation Trove LLP ([innovationtrove.in](https://innovationtrove.in/)) | *Nov 2022 – Present*
-- Developed, customized, and maintained multiple full-stack web applications across ed-tech, healthcare, e-commerce, estimation tools, and AI domains.
-- Collaborated on database architecture, REST API development, admin dashboards, bug fixing, and live client deployments.
-
+  
 ---
 
 ## 🚀 Detailed Project Portfolio
